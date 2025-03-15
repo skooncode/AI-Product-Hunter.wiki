@@ -3,10 +3,9 @@ A smarter way to discover, rank, and flag AI agents based on trust, security, an
 
 🌟 Overview
 AI Product Hunter is a platform designed to rank AI agents based on reliability and performance. Our mission is to help users find trustworthy AI solutions while flagging or blacklisting those that pose risks, such as:
-* * 
-✅ Security vulnerabilities
-✅ Data theft or compromise
-✅ Public exposure of sensitive content
+* ✅ Security vulnerabilities
+* ✅ Data theft or compromise
+* ✅ Public exposure of sensitive content
 
 With AI Product Hunter, you get transparent insights into AI products, ensuring a safer AI ecosystem.
 
@@ -24,13 +23,16 @@ With AI Product Hunter, you get transparent insights into AI products, ensuring 
 `cd ai-product-hunter`
 
 2️⃣ Install Dependencies
+
 We use pnpm for fast and efficient package management:
 
 `pnpm install`
 
 3️⃣ Set Up Firebase & Environment Variables
+
 Configure Firebase for hosting and authentication.
 Add a .env file with the necessary API keys and secrets.
+
 4️⃣ Run the Project
 
 `pnpm run dev`
