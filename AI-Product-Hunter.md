@@ -3,6 +3,7 @@ A smarter way to discover, rank, and flag AI agents based on trust, security, an
 
 🌟 Overview
 AI Product Hunter is a platform designed to rank AI agents based on reliability and performance. Our mission is to help users find trustworthy AI solutions while flagging or blacklisting those that pose risks, such as:
+* * 
 ✅ Security vulnerabilities
 ✅ Data theft or compromise
 ✅ Public exposure of sensitive content
@@ -18,24 +19,22 @@ With AI Product Hunter, you get transparent insights into AI products, ensuring 
 
 🛠️ Getting Started
 1️⃣ Clone the Repository
-git clone https://github.com/skooncode/AI-Product-Hunter.git
-cd ai-product-hunter
+
+`git clone https://github.com/skooncode/AI-Product-Hunter.git`
+`cd ai-product-hunter`
 
 2️⃣ Install Dependencies
 We use pnpm for fast and efficient package management:
 
-bash
-Copy
-Edit
-pnpm install
+`pnpm install`
+
 3️⃣ Set Up Firebase & Environment Variables
 Configure Firebase for hosting and authentication.
 Add a .env file with the necessary API keys and secrets.
 4️⃣ Run the Project
-bash
-Copy
-Edit
-pnpm run dev
+
+`pnpm run dev`
+
 Now, open http://localhost:3000/ in your browser to explore the platform! 🎉
 
 👥 Contributing
@@ -43,10 +42,10 @@ We ❤️ contributions!
 
 To contribute:
 
-Check out our [Contribution Guide](https://github.com/skooncode/AI-Product-Hunter/wiki/Contributing)
-Fork the repo & create a new branch
-Submit a Pull Request (PR) 🎯
-🙌 Join us in making AI safer & more transparent!
+* Check out our [Contribution Guide](https://github.com/skooncode/AI-Product-Hunter/wiki/Contributing)
+* Fork the repo & create a new branch
+* Submit a Pull Request (PR) 🎯
+* 🙌 Join us in making AI safer & more transparent!
 
 📜 License
 This project is licensed under the MIT License – feel free to use, modify, and improve it!
