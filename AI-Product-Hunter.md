@@ -10,11 +10,12 @@ AI Product Hunter is a platform designed to rank AI agents based on reliability 
 With AI Product Hunter, you get transparent insights into AI products, ensuring a safer AI ecosystem.
 
 🔥 Key Features
-✅ AI Product Ranking – Compare AI agents based on user reviews, performance metrics, and security compliance.
-🚨 Blacklist & Flagging System – Report AI tools involved in unethical practices like data compromise or privacy breaches.
-📌 Areas of Impact Categorization – Classify AI agents based on usage (e.g., Admin tools, User applications, Data processing, etc.).
-📊 Status Monitoring – Easily track whether an AI agent is active or inactive.
-💡 Community-Driven Feedback – Share reviews and flag suspicious AI tools for better transparency.
+
+* ✅ AI Product Ranking – Compare AI agents based on user reviews, performance metrics, and security compliance.
+* 🚨 Blacklist & Flagging System – Report AI tools involved in unethical practices like data compromise or privacy breaches.
+* 📌 Areas of Impact Categorization – Classify AI agents based on usage (e.g., Admin tools, User applications, Data processing, etc.).
+* 📊 Status Monitoring – Easily track whether an AI agent is active or inactive.
+* 💡 Community-Driven Feedback – Share reviews and flag suspicious AI tools for better transparency.
 
 🛠️ Getting Started
 1️⃣ Clone the Repository
