@@ -18,9 +18,11 @@ With AI Product Hunter, you get transparent insights into AI products, ensuring 
 * 💡 Community-Driven Feedback – Share reviews and flag suspicious AI tools for better transparency.
 
 🛠️ Getting Started
+
 1️⃣ Clone the Repository
 
 `git clone https://github.com/skooncode/AI-Product-Hunter.git`
+
 `cd ai-product-hunter`
 
 2️⃣ Install Dependencies
